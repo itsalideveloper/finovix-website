@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"/><meta name="viewport" content="width=device-width,initial-scale=1"/><title>Contact — Finovix</title><link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet"><link rel="stylesheet" href="css/styles.css"></head>
+<body>
+  <!-- header copy -->
+  <header class="nav"><div class="container nav-inner"><a class="brand" href="/"><img src="assets/logo.png" alt="Finovix" class="logo"> <span>Finovix Solutions</span></a><nav class="nav-links"><a href="/">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="portfolio.html">Portfolio</a><a href="contact.html" class="btn small">Contact</a></nav><button id="nav-toggle" class="nav-toggle">☰</button></div></header>
+
+  <main class="container" style="padding:40px 0;">
+    <h1>Contact Us</h1>
+    <p>If you'd like a free consultation, drop us a message and we'll respond within 24 hours.</p>
+
+    <!-- Netlify form -->
+    <form name="contact" method="POST" data-netlify="true" netlify-honeypot="bot-field" class="contact-form">
+      <input type="hidden" name="form-name" value="contact">
+      <p class="hidden"><label>Don’t fill this if human: <input name="bot-field"></label></p>
+
+      <label>Name</label><input type="text" name="name" required>
+      <label>Email</label><input type="email" name="email" required>
+      <label>Company</label><input type="text" name="company">
+      <label>Message</label><textarea name="message" rows="6" required></textarea>
+      <button class="btn" type="submit">Send Message</button>
+    </form>
+  </main>
+
+  <footer class="footer"><div class="container footer-grid"><div><img src="assets/logo.png" alt="logo" class="logo-sm"><p>Finovix Solutions</p></div><div><h4>Services</h4><ul class="links"><li><a href="services.html">Bookkeeping</a></li></ul></div><div><h4>Contact</h4><p>Email: <a href="mailto:info@finovixsolutions.com">info@finovixsolutions.com</a></p></div></div><div class="copyright">© <span id="yr5"></span> Finovix Solutions</div></footer>
+  <script>document.getElementById('yr5').innerText = new Date().getFullYear();</script>
+</body></html>
